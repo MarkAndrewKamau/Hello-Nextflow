@@ -1,0 +1,8 @@
+2026-03-31 11:20:15	2.2s	jolly_yonath	OK	f9025bf3263c68d6ad7e51f911b224c0	8a9a0bdf-abab-497e-bd5e-822ee28a2ff9	nextflow run hello-world.nf
+2026-03-31 11:23:34	3s	maniac_venter	OK	f9025bf3263c68d6ad7e51f911b224c0	d609fd14-6d91-407e-8086-5ec868a0439a	nextflow run hello-world.nf
+2026-03-31 11:40:32	2.2s	nauseous_curry	OK	71d6468ee7497fdd7b3727dc29cb7085	18958a54-8aa7-44f9-9ddc-bbb25e8f3dd8	nextflow run hello-world.nf
+2026-03-31 11:44:25	2.2s	angry_hoover	OK	7e1379b3a7c7fa01e751de1d09e6cb15	9eba26a4-61f2-4e0a-98a2-dafc04c116a1	nextflow run hello-world.nf
+2026-03-31 11:51:29	3s	boring_faggin	OK	2621a3e4f25589ab643967899ca80843	2ca5ac90-7942-46ed-bc24-47f44abca23e	nextflow run hello-world.nf
+2026-03-31 12:25:16	3s	awesome_jepsen	OK	a0de88410437772c434a502eb2f1e50f	36d99c29-864a-40bd-a9bd-644b6d548110	nextflow run hello-world.nf --input 'Bonjour le monde!'
+2026-03-31 12:40:00	-	determined_waddington	-	f5c3cc64b8bc23b6785ae3afce89d67c	4388cb40-6f49-4077-b01d-68d96a4bee64	nextflow run hello-world.nf
+2026-03-31 12:44:41	3.3s	loving_boyd	OK	263bfed9d1a22d5c3a5d69723845c222	625f318b-74b4-43a1-af66-448b503cf950	nextflow run hello-world.nf

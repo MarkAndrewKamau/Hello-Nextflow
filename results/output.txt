@@ -1,0 +1,1 @@
+/home/markandrew/Nextflow-Pipelines/Hello-Nextflow/work/29/feda88439b44ff11d4a1b9c0b1cb10/output.txt

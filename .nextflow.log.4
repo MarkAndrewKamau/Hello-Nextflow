@@ -1,0 +1,61 @@
+Mar-31 11:44:24.441 [main] DEBUG nextflow.cli.Launcher - $> nextflow run hello-world.nf
+Mar-31 11:44:24.576 [main] DEBUG nextflow.cli.CmdRun - N E X T F L O W  ~  version 25.10.4
+Mar-31 11:44:24.616 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/home/markandrew/.nextflow/plugins; core-plugins: nf-amazon@3.4.4,nf-azure@1.20.2,nf-cloudcache@0.5.0,nf-codecommit@0.5.0,nf-console@1.3.0,nf-google@1.23.5,nf-k8s@1.2.2,nf-tower@1.17.5,nf-wave@1.16.1
+Mar-31 11:44:24.651 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+Mar-31 11:44:24.652 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+Mar-31 11:44:24.657 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.12.0 in 'deployment' mode
+Mar-31 11:44:24.679 [main] DEBUG nextflow.util.RetryConfig - Missing nextflow session - using default retry config
+Mar-31 11:44:24.883 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+Mar-31 11:44:24.993 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
+Mar-31 11:44:24.993 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[]
+Mar-31 11:44:25.020 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /home/markandrew/.nextflow/secrets/store.json
+Mar-31 11:44:25.037 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [nextflow.secret.LocalSecretsProvider@53e3a87a] - activable => nextflow.secret.LocalSecretsProvider@53e3a87a
+Mar-31 11:44:25.057 [main] DEBUG nextflow.cli.CmdRun - Applied DSL=2 by global default
+Mar-31 11:44:25.081 [main] DEBUG nextflow.cli.CmdRun - Launching `hello-world.nf` [angry_hoover] DSL2 - revision: 7e1379b3a7
+Mar-31 11:44:25.201 [main] DEBUG nextflow.Session - Session UUID: 9eba26a4-61f2-4e0a-98a2-dafc04c116a1
+Mar-31 11:44:25.202 [main] DEBUG nextflow.Session - Run name: angry_hoover
+Mar-31 11:44:25.203 [main] DEBUG nextflow.Session - Executor pool size: 8
+Mar-31 11:44:25.218 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
+Mar-31 11:44:25.229 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=24; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Mar-31 11:44:25.263 [main] DEBUG nextflow.cli.CmdRun - 
+  Version: 25.10.4 build 11173
+  Created: 10-02-2026 15:17 UTC (18:17 EAST)
+  System: Linux 6.18.13-200.fc43.x86_64
+  Runtime: Groovy 4.0.28 on OpenJDK 64-Bit Server VM 17.0.10+7
+  Encoding: UTF-8 (UTF-8)
+  Process: 12317@fedora [192.168.2.145]
+  CPUs: 8 - Mem: 15.4 GB (446.6 MB) - Swap: 8 GB (8 GB)
+Mar-31 11:44:25.294 [main] DEBUG nextflow.Session - Work-dir: /home/markandrew/Nextflow-Pipelines/Hello-Nextflow/work [btrfs]
+Mar-31 11:44:25.295 [main] DEBUG nextflow.Session - Script base path does not exist or is not a directory: /home/markandrew/Nextflow-Pipelines/Hello-Nextflow/bin
+Mar-31 11:44:25.308 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[]
+Mar-31 11:44:25.323 [main] DEBUG nextflow.Session - Observer factory (v2): LinObserverFactory
+Mar-31 11:44:25.328 [main] DEBUG nextflow.Session - Observer factory (v2): DefaultObserverFactory
+Mar-31 11:44:25.400 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
+Mar-31 11:44:25.416 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 9; maxThreads: 1000
+Mar-31 11:44:25.503 [main] DEBUG nextflow.Session - Session start
+Mar-31 11:44:26.198 [main] DEBUG nextflow.script.ScriptRunner - > Launching execution
+Mar-31 11:44:26.335 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Mar-31 11:44:26.335 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-31 11:44:26.351 [main] DEBUG nextflow.executor.Executor - [warm up] executor > local
+Mar-31 11:44:26.362 [main] DEBUG n.processor.LocalPollingMonitor - Creating local task monitor for executor 'local' > cpus=8; memory=15.4 GB; capacity=8; pollInterval=100ms; dumpInterval=5m
+Mar-31 11:44:26.366 [main] DEBUG n.processor.TaskPollingMonitor - >>> barrier register (monitor: local)
+Mar-31 11:44:26.423 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'say_hello': maxForks=0; fair=false; array=0
+Mar-31 11:44:26.549 [main] DEBUG nextflow.Session - Workflow process names [dsl2]: say_hello
+Mar-31 11:44:26.572 [main] DEBUG nextflow.Session - Igniting dataflow network (1)
+Mar-31 11:44:26.573 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > say_hello
+Mar-31 11:44:26.575 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
+  Script_186fad75a9cfde73: /home/markandrew/Nextflow-Pipelines/Hello-Nextflow/hello-world.nf
+Mar-31 11:44:26.575 [main] DEBUG nextflow.script.ScriptRunner - > Awaiting termination 
+Mar-31 11:44:26.575 [main] DEBUG nextflow.Session - Session await
+Mar-31 11:44:26.826 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-31 11:44:26.829 [Task submitter] INFO  nextflow.Session - [21/d64724] Submitted process > say_hello
+Mar-31 11:44:26.857 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 1; name: say_hello; status: COMPLETED; exit: 0; error: -; workDir: /home/markandrew/Nextflow-Pipelines/Hello-Nextflow/work/21/d64724f849d7ec56c3a6c118df1a2d]
+Mar-31 11:44:26.859 [Task monitor] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'TaskFinalizer' minSize=10; maxSize=24; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Mar-31 11:44:26.909 [main] DEBUG nextflow.Session - Session await > all processes finished
+Mar-31 11:44:26.946 [Task monitor] DEBUG n.processor.TaskPollingMonitor - <<< barrier arrives (monitor: local) - terminating tasks monitor poll loop
+Mar-31 11:44:26.947 [main] DEBUG nextflow.Session - Session await > all barriers passed
+Mar-31 11:44:26.955 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'TaskFinalizer' shutdown completed (hard=false)
+Mar-31 11:44:26.969 [main] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=1; failedCount=0; ignoredCount=0; cachedCount=0; pendingCount=0; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=0; succeedDuration=6ms; failedDuration=0ms; cachedDuration=0ms;loadCpus=0; loadMemory=0; peakRunning=1; peakCpus=1; peakMemory=0; ]
+Mar-31 11:44:27.174 [main] DEBUG nextflow.cache.CacheDB - Closing CacheDB done
+Mar-31 11:44:27.224 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'FileTransfer' shutdown completed (hard=false)
+Mar-31 11:44:27.224 [main] DEBUG nextflow.script.ScriptRunner - > Execution complete -- Goodbye
